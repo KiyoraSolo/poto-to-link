@@ -1,0 +1,9 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "notifications": { ".read": true },
+    "locks": { ".read": true },
+    "stats": { ".read": true }
+  }
+}
